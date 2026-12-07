@@ -1,3 +1,4 @@
+import Head from "next/head";
 import { MENU } from "../lib/menu";
 import { useState } from "react";
 
@@ -25,6 +26,9 @@ export default function Home() {
 
   return (
     <div style={{padding:20, maxWidth:700, margin:"auto", fontFamily:"sans-serif"}}>
+    <Head>
+<meta name="google-site-verification" content="JflirbJK3lR2WI4ja8Dz3tNMhwGMw2aqknainkcaL8k" />
+</Head>
       <h1>📱💻 Phones & Laptops - Kumasi</h1>
       <p>Your plug for original phones and laptops in Kumasi. All tested, guaranteed, and at student-friendly prices. Order online, pick up fast or we deliver.</p>
       {MENU.map(item => (
