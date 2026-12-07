@@ -44,4 +44,4 @@ export default function Home() {
       <button onClick={order} style={{padding:12, width:"100%", background:"black", color:"white"}}>Place Order - Pay on Pickup</button>
     </div>
   );
-}
+}5.53909, -0.20112
